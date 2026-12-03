@@ -1,0 +1,72 @@
+{
+  "annual": [
+    {
+      "year": 2024,
+      "geo": "US",
+      "applications": 5228063,
+      "high_propensity": 1704402,
+      "hba_pct": 32.601022597
+    },
+    {
+      "year": 2025,
+      "geo": "US",
+      "applications": 5696742,
+      "high_propensity": 1689119,
+      "hba_pct": 29.650614334
+    }
+  ],
+  "jan_nov": [
+    {
+      "year": 2024,
+      "geo": "US",
+      "applications": 4904258,
+      "high_propensity": 1598942,
+      "hba_pct": 32.603137926
+    },
+    {
+      "year": 2025,
+      "geo": "US",
+      "applications": 5261651,
+      "high_propensity": 1569420,
+      "hba_pct": 29.827519917
+    }
+  ],
+  "regional_bridge": [
+    {
+      "geo": "MW",
+      "applications_delta": 103913,
+      "high_propensity_delta": -6155,
+      "hba_pct_2024": 31.654325968,
+      "hba_pct_2025": 27.614210362,
+      "within_pp": -0.676016944,
+      "mix_pp": 0.138290761
+    },
+    {
+      "geo": "NO",
+      "applications_delta": 42723,
+      "high_propensity_delta": -6243,
+      "hba_pct_2024": 36.13436018,
+      "hba_pct_2025": 33.443901737,
+      "within_pp": -0.386646264,
+      "mix_pp": -0.156870369
+    },
+    {
+      "geo": "SO",
+      "applications_delta": 181128,
+      "high_propensity_delta": -13611,
+      "hba_pct_2024": 31.159088604,
+      "hba_pct_2025": 28.387627962,
+      "within_pp": -1.236736822,
+      "mix_pp": -0.152700429
+    },
+    {
+      "geo": "WE",
+      "applications_delta": 140915,
+      "high_propensity_delta": 10726,
+      "hba_pct_2024": 33.798176562,
+      "hba_pct_2025": 31.156551607,
+      "within_pp": -0.641184723,
+      "mix_pp": 0.161456525
+    }
+  ]
+}

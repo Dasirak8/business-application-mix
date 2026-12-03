@@ -1,0 +1,7 @@
+{
+  "source_url": "https://www.census.gov/econ/bfs/csv/bfs_monthly.csv",
+  "retrieved_on": "2026-12-03",
+  "source_release": "2026-11-12",
+  "raw_sha256_at_retrieval": "47975a1c7bca0aad7e8206bc40cbf4545c84b4cf5cc44aa9aeb8380b1b57b0cf",
+  "scoped_sha256": "1d03b4a419f26cf0ca9780db19643c8cbe0121f4a93bf48f74b59d6eb634f83b"
+}
